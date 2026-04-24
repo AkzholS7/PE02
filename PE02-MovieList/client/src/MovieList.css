@@ -1,0 +1,44 @@
+.container {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: black;
+}
+
+select {
+  padding: 8px;
+  margin: 15px;
+  font-size: 16px;
+}
+
+.movie-list {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.movie-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #f5f5f5;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  background-color: #e6e6e6;
+}
+
+.movie-card h2 {
+  margin: 0;
+  color: black;
+}
+
+.movie-card p {
+  margin: 5px 0;
+}
